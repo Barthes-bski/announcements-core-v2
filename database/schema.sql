@@ -1,0 +1,26 @@
+-- MySQL / MariaDB. Para instalaciones nuevas: si ya tienes la tabla de Laravel, no lo ejecutes.
+CREATE TABLE announcements (
+    id            CHAR(36)     NOT NULL PRIMARY KEY,
+    title         VARCHAR(255) NOT NULL,
+    content       TEXT         NULL,
+    type          VARCHAR(20)  NOT NULL DEFAULT 'info',
+    placement     VARCHAR(30)  NOT NULL DEFAULT 'popup',
+    image_path    VARCHAR(255) NULL,
+    cta_label     VARCHAR(100) NULL,
+    cta_url       VARCHAR(500) NULL,
+    featured      TINYINT(1)   NOT NULL DEFAULT 0,
+    is_dismissible TINYINT(1)  NOT NULL DEFAULT 1,
+    priority      INT          NOT NULL DEFAULT 0,
+    sort_order    INT          NOT NULL DEFAULT 0,
+    status        VARCHAR(20)  NOT NULL DEFAULT 'draft',
+    starts_at     DATETIME     NULL,
+    ends_at       DATETIME     NULL,
+    published_at  DATETIME     NULL,
+    `trigger`     VARCHAR(20)  NOT NULL DEFAULT 'page_load',
+    trigger_delay INT          NULL,
+    target_pages  TEXT         NULL,
+    created_at    DATETIME     NULL,
+    updated_at    DATETIME     NULL,
+    deleted_at    DATETIME     NULL,
+    INDEX announcements_display (placement, status)
+);

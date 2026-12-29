@@ -1,0 +1,14 @@
+{
+    "name": "inudev/announcements-core",
+    "description": "Avisos con ubicación, vigencia, prioridad y segmentación por página, sin framework.",
+    "type": "library",
+    "require": {
+        "php": ">=7.3",
+        "ext-fileinfo": "*",
+        "ext-json": "*",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": { "Inudev\\Announcements\\": "src/" }
+    }
+}

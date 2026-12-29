@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173d30"/>
+      <stop offset="1" stop-color="#5f8b74"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d58f"/>
+      <stop offset="1" stop-color="#d99757"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" fill="url(#bg)"/>
+  <circle cx="790" cy="118" r="86" fill="url(#sun)" opacity=".9"/>
+  <path d="M0 470 C180 425 310 490 470 462 C640 432 780 485 960 446 L960 560 L0 560 Z" fill="#2f5d49"/>
+  <path d="M0 512 C220 470 370 535 550 505 C730 475 860 520 960 498 L960 560 L0 560 Z" fill="#234a3a"/>
+  <path d="M205 448 V288 L430 170 L655 288 V448 Z" fill="rgba(255,255,255,.16)" stroke="rgba(255,255,255,.78)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M395 448 V338 H465 V448 Z" fill="rgba(255,255,255,.42)"/>
+  <rect x="265" y="318" width="62" height="58" rx="8" fill="rgba(255,255,255,.55)"/>
+  <rect x="530" y="318" width="62" height="58" rx="8" fill="rgba(255,255,255,.55)"/>
+  <path d="M430 170 V118 M430 124 L482 142 L430 160" fill="none" stroke="#f6d58f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="94" fill="#f3efe6" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5">TERRANOVA</text>
+  <text x="64" y="128" fill="rgba(243,239,230,.72)" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">PROPIEDADES</text>
+</svg>

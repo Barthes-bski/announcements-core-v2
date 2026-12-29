@@ -1,0 +1,40 @@
+# Composer
+/vendor/
+/composer.phar
+/composer.lock
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+.env.lerd_override
+
+# Lerd (configuración local)
+/.lerd.local.yaml
+
+# Subidas de imágenes
+/uploads/
+
+# PHP
+*.log
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores e IDEs
+/.idea/
+/.vscode/
+
+# Herramientas locales / asistentes de IA
+/.claude/
+/.cursor/
+/.gemini/
+/.junie/
+/AGENTS.md
+/GEMINI.md
+/.github/copilot-instructions.md
+/.mcp.json
+/opencode.json

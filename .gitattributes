@@ -1,0 +1,27 @@
+* text=auto eol=lf
+
+*.php text
+*.md text
+*.sql text
+*.js text
+*.css text
+*.svg text
+*.json text
+*.yml text
+*.yaml text
+*.xml text
+*.sh text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+/tests export-ignore
+/demo export-ignore
+/docs export-ignore
+/.github export-ignore
