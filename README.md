@@ -68,3 +68,7 @@ Copia `public/announcements.js` a tu sitio y agrega:
 - `exit_intent` en pantallas táctiles se dispara a los 15 segundos.
 - `is_dismissible = 0` hace que vuelva a aparecer en cada visita (igual se puede cerrar).
 - `content` se muestra como texto plano.
+
+## Licencia
+
+MIT. Debes conservar el aviso de copyright y los créditos al creador original (ver `LICENSE`).

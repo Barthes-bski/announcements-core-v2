@@ -2,6 +2,14 @@
     "name": "inudev/announcements-core",
     "description": "Avisos con ubicación, vigencia, prioridad y segmentación por página, sin framework.",
     "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Matias SL",
+            "email": "matias.sl.dev@gmail.com",
+            "role": "Developer"
+        }
+    ],
     "require": {
         "php": ">=7.3",
         "ext-fileinfo": "*",
